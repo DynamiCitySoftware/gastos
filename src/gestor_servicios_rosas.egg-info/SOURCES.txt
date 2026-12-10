@@ -1,0 +1,15 @@
+README.md
+pyproject.toml
+src/gestor_servicios_rosas/__init__.py
+src/gestor_servicios_rosas/config.py
+src/gestor_servicios_rosas/main.py
+src/gestor_servicios_rosas/models.py
+src/gestor_servicios_rosas/scanner.py
+src/gestor_servicios_rosas/service.py
+src/gestor_servicios_rosas/sheets_repo.py
+src/gestor_servicios_rosas.egg-info/PKG-INFO
+src/gestor_servicios_rosas.egg-info/SOURCES.txt
+src/gestor_servicios_rosas.egg-info/dependency_links.txt
+src/gestor_servicios_rosas.egg-info/entry_points.txt
+src/gestor_servicios_rosas.egg-info/requires.txt
+src/gestor_servicios_rosas.egg-info/top_level.txt

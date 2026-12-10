@@ -1,0 +1,2 @@
+[console_scripts]
+gestor-servicios = gestor_servicios_rosas.main:main

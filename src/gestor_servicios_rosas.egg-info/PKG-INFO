@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: gestor_servicios_rosas
+Version: 0.1.0
+Summary: Carga idempotente de comprobantes a Google Sheets desde estructura de carpetas
+Requires-Python: >=3.11
+Requires-Dist: pydantic>=2.0
+Requires-Dist: gspread>=6.0
+Requires-Dist: google-auth>=2.0
+Requires-Dist: google-api-python-client>=2.0

@@ -31,3 +31,16 @@ class Comprobante(BaseModel):
             self.mes_pago,
             self.comprobante,
         ]
+
+    def to_row_with_link(self, file_url: str) -> list[str]:
+        """Misma fila A-E pero E es fórmula HYPERLINK con texto visible = comprobante."""
+        safe_url = file_url.replace('"', "")
+        display = self.comprobante.replace('"', "")
+        formula = f'=HYPERLINK("{safe_url}";"{display}")'
+        return [
+            self.nombre,
+            str(self.monto),
+            self.mes_emision,
+            self.mes_pago,
+            formula,
+        ]
