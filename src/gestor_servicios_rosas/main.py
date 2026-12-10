@@ -10,7 +10,9 @@ from zoneinfo import ZoneInfo
 from .config import (
     ANIO,
     CREDENTIALS_ENV_VAR,
+    DRIVE_CLIENT_SECRETS,
     DRIVE_FOLDER_ID,
+    DRIVE_TOKEN_PATH,
     ROOT_DIR,
     TIMEZONE_STR,
     URL_SHEET_SERVICIOS,
@@ -43,7 +45,7 @@ def parse_args() -> int:
 
 
 def main() -> int:
-    """Flujo: --mes -> scan -> diff Sheets -> upload Drive faltantes -> append con links."""
+    """Flujo: --mes -> scan -> diff Sheets -> upload Drive OAuth -> append con links."""
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
     mes_num = parse_args()
     mes_str = f"{mes_num:02d}"
@@ -68,7 +70,7 @@ def main() -> int:
     if not missing:
         return 0
 
-    drive = DriveRepo(creds_path, DRIVE_FOLDER_ID)
+    drive = DriveRepo(DRIVE_CLIENT_SECRETS, DRIVE_TOKEN_PATH, DRIVE_FOLDER_ID)
     drive_map = drive.get_existing_name_to_id()
 
     rows: list[list[str]] = []

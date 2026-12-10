@@ -2,6 +2,7 @@ README.md
 pyproject.toml
 src/gestor_servicios_rosas/__init__.py
 src/gestor_servicios_rosas/config.py
+src/gestor_servicios_rosas/drive_repo.py
 src/gestor_servicios_rosas/main.py
 src/gestor_servicios_rosas/models.py
 src/gestor_servicios_rosas/scanner.py

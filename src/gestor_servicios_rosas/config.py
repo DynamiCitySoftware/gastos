@@ -7,15 +7,19 @@ from pathlib import Path
 ROOT_DIR: Path = Path("/home/andres/martinez_rosas/servicios")
 
 # Tu URL real 2026. No es valor genérico.
-URL_SHEET_SERVICIOS: str = "https://docs.google.com/spreadsheets/d/1fquCRGb7uGguPpcLHtF8Qddlxna35zx7badAHD5MVOc/edit"
+URL_SHEET_SERVICIOS: str = "https://docs.google.com/spreadsheets/d/1RDqG0QCoHLQ4nHqwytlamtg6Y4DT9iIyZ5Lcrug122k/edit"
 
 # Valor fijo por año.
 ANIO: str = "2026"
 
-# VALOR GENÉRICO: reemplazar por el ID real de tu carpeta Drive del Paso 1.
-# Qué poner acá: solo el ID, no la URL completa.
-# Ejemplo formato real: "1aBcDeFgHiJkLmNoPqRsTuVwXyZ123456"
-DRIVE_FOLDER_ID: str = "1EBUNVt_fTaJZefTkofHyCosn7K9xr1a4"
+# ID real que ya corregiste. Solo ID, sin URL.
+DRIVE_FOLDER_ID: str = "1Lgf8t5nFbqT_kONZXh4vGMbTAl7bRmVu"
+
+# Ruta real del client_secret OAuth que creaste en Paso 1. No es valor genérico.
+DRIVE_CLIENT_SECRETS: str = "/home/andres/Programacion/secret/client_secret_834595987815-s36t4nb3lolmt6epie0cq46qvd01g4iq.apps.googleusercontent.com.json"
+
+# Ruta real donde se guardará el token de usuario tras autorizar una vez.
+DRIVE_TOKEN_PATH: str = "/home/andres/Programacion/secret/drive-token.json"
 
 ALLOWED_EXTS: frozenset[str] = frozenset({".jpg", ".jpeg", ".png", ".webp", ".pdf"})
 
